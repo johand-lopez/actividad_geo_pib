@@ -1,0 +1,1917 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="./" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Mortalidad General en el departamento de Antioquia &#8212; My sample book</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+
+  
+  <link href="_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=eba8b062" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=13237357" />
+    <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css?v=6644e6bb" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=95c83b7e" />
+  
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
+  <script src="_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+    <script src="_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="_static/doctools.js?v=9a2dae69"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="_static/copybutton.js?v=f281be69"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="_static/togglebutton.js?v=4a39c7ea"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script src="_static/design-tabs.js?v=f930bc37"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'notebooks';</script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="prev" title="Mortalidad en Antioquia – Análisis Georreferenciado" href="intro.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  </head>
+  
+  
+  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-primary-sidebar-checkbox"/>
+  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-secondary-sidebar-checkbox"/>
+  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
+  
+  <div class="search-button__wrapper">
+    <div class="search-button__overlay"></div>
+    <div class="search-button__search-container">
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         id="search-input"
+         placeholder="Search this book..."
+         aria-label="Search this book..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form></div>
+  </div>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <div class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="intro.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="_static/logo.png" class="logo__image only-light" alt="My sample book - Home"/>
+    <script>document.write(`<img src="_static/logo.png" class="logo__image only-dark" alt="My sample book - Home"/>`);</script>
+  
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+ <script>
+ document.write(`
+   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <span class="search-button__default-text">Search</span>
+    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+   </button>
+ `);
+ </script></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="intro.html">
+                    Mortalidad en Antioquia – Análisis Georreferenciado
+                </a>
+            </li>
+        </ul>
+        <ul class="current nav bd-sidenav">
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">Mortalidad General en el departamento de Antioquia</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+  </div>
+  
+  <div id="rtd-footer-container"></div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-source-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Source repositories">
+    <i class="fab fa-github"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="https://github.com/executablebooks/jupyter-book" target="_blank"
+   class="btn btn-sm btn-source-repository-button dropdown-item"
+   title="Source repository"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+<span class="btn__text-container">Repository</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/executablebooks/jupyter-book/issues/new?title=Issue%20on%20page%20%2Fnotebooks.html&body=Your%20issue%20content%20here." target="_blank"
+   class="btn btn-sm btn-source-issues-button dropdown-item"
+   title="Open an issue"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-lightbulb"></i>
+  </span>
+<span class="btn__text-container">Open issue</span>
+</a>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Download this page">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="_sources/notebooks.ipynb" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Download source file"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.ipynb</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Print to PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
+  </button>
+`);
+</script>
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+  </button>
+`);
+</script>
+<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Mortalidad General en el departamento de Antioquia</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#objetivo-del-analisis-de-georreferenciacion">Objetivo del análisis de georreferenciación</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#librerias">Librerias</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#carga-de-los-datos">Carga de los datos</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#dataset-antioquia">Dataset Antioquia</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#estructura-general">Estructura general</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#dataset-filtrado">Dataset filtrado</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#naturaleza-de-las-variables">Naturaleza de las variables</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#porcentaje-de-nulos">Porcentaje de nulos</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#exploracion-de-categorias-de-la-variable-nombremunicipio">Exploración de categorías de la variable <em>NombreMunicipio</em></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#exploracion-de-categorias-de-la-variable-ano">Exploración de categorías de la variable <em>Año</em></a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#estadistica-descriptiva-de-numerocasos">Estadistica descriptiva de NumeroCasos</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#estadistica-descriptiva-de-tasaxmilhabitantes">Estadistica descriptiva de TasaXMilHabitantes</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#distribucion-de-tasaxmilhabitantes">Distribución de TasaXMilHabitantes</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prueba-analitica-shapirowilk">Prueba analítica: Shapiro–Wilk</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#analisis-de-outliers">Analisis de Outliers</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#dataset-shapefile">Dataset Shapefile</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id1">Estructura general</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id2">Dataset filtrado</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#conversion-a-geodataframe">Conversión a GeoDataFrame</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#mapa-base-de-antioquia-municipios">Mapa base de Antioquia – Municipios</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#distribucion-espacial-de-la-tasa-de-mortalidad-en-antioquia">Distribución espacial de la tasa de mortalidad en Antioquia</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#interpretacion-del-mapa-de-mortalidad-en-antioquia">Interpretación del mapa de mortalidad en Antioquia</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#municipios-con-mayor-promedio-de-mortalidad">Municipios con mayor promedio de mortalidad</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#municipios-con-menor-promedio-de-mortalidad">Municipios con menor promedio de mortalidad</a></li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#promedio-de-mortalidad-por-subregion-en-antioquia">Promedio de mortalidad por subregión en Antioquia</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#casos-de-defuncion-por-municipio">Casos de defunción por municipio</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#municipios-con-mayor-numero-de-defunciones">Municipios con mayor numero de defunciones</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="mortalidad-general-en-el-departamento-de-antioquia">
+<h1>Mortalidad General en el departamento de Antioquia<a class="headerlink" href="#mortalidad-general-en-el-departamento-de-antioquia" title="Link to this heading">#</a></h1>
+<p>Vamos a trabajar con un dataset que contiene el número de casos y la tasa anual (por mil habitantes) de mortalidad general en el departamento de Antioquia, desde el año 2005 hasta 2021.</p>
+<p>A continuación se describen las variables incluidas en el dataset de mortalidad en Antioquia:</p>
+<ul class="simple">
+<li><p><strong>NombreMunicipio</strong>:
+Nombre con el que se identifica a cada municipio que hace parte de la jurisdicción territorial del departamento de Antioquia.</p></li>
+<li><p><strong>CodigoMunicipio</strong>:
+Código alfanumérico de cinco (5) dígitos que identifica de manera única a cada municipio dentro de la división política y administrativa de Colombia (DIVIPOLA).</p></li>
+<li><p><strong>Ubicacion</strong>:
+Coordenadas de latitud y longitud que permiten ubicar el centro geográfico de cada municipio en el mapa.</p></li>
+<li><p><strong>NombreRegion</strong>:
+Nombre de la subregión a la que pertenece el municipio. Las subregiones son divisiones territoriales internas del departamento de Antioquia.</p></li>
+<li><p><strong>CodigoRegion</strong>:
+Identificador de la subregión correspondiente al municipio. Cada subregión de Antioquia cuenta con un código único.</p></li>
+<li><p><strong>Año</strong>:
+Año de referencia para los datos de casos de mortalidad y la tasa de mortalidad reportada en la fila.</p></li>
+<li><p><strong>NumeroCasos</strong>:
+Número de casos de defunción ocurridos en el municipio durante el año indicado.</p></li>
+<li><p><strong>TasaXMilHabitantes</strong>:
+Tasa de mortalidad que expresa el número de fallecimientos por cada mil habitantes en el municipio para el año correspondiente.</p></li>
+</ul>
+<section id="objetivo-del-analisis-de-georreferenciacion">
+<h2>Objetivo del análisis de georreferenciación<a class="headerlink" href="#objetivo-del-analisis-de-georreferenciacion" title="Link to this heading">#</a></h2>
+<p>El objetivo de este trabajo es <strong>integrar y analizar la información de mortalidad en el departamento de Antioquia de manera espacial</strong>, utilizando herramientas de georreferenciación en Python.</p>
+<p>A partir de los datos de defunciones y de la tasa de mortalidad por cada mil habitantes en cada municipio, junto con las geometrías oficiales de los límites municipales, se busca:</p>
+<ul class="simple">
+<li><p><strong>Visualizar la distribución espacial</strong> de la mortalidad en los municipios de Antioquia.</p></li>
+<li><p><strong>Identificar patrones territoriales</strong> que puedan reflejar diferencias en las condiciones de salud, acceso a servicios médicos o características demográficas.</p></li>
+<li><p><strong>Generar mapas coropléticos</strong> y otras representaciones gráficas que faciliten la comprensión de las áreas con mayor o menor riesgo de mortalidad.</p></li>
+</ul>
+</section>
+<section id="librerias">
+<h2>Librerias<a class="headerlink" href="#librerias" title="Link to this heading">#</a></h2>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">geopandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">gpd</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">tabulate</span><span class="w"> </span><span class="kn">import</span> <span class="n">tabulate</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">seaborn</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">sns</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">scipy.stats</span><span class="w"> </span><span class="kn">import</span> <span class="n">shapiro</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">warnings</span>
+<span class="n">warnings</span><span class="o">.</span><span class="n">filterwarnings</span><span class="p">(</span><span class="s2">&quot;ignore&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="carga-de-los-datos">
+<h2>Carga de los datos<a class="headerlink" href="#carga-de-los-datos" title="Link to this heading">#</a></h2>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">ruta_dataset</span> <span class="o">=</span> <span class="sa">r</span><span class="s2">&quot;C:\Users\johan\Downloads\Mortalidad_General_en_el_departamento_de_Antioquia_desde_2005_20250915.csv&quot;</span>
+<span class="n">dataset</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="n">ruta_dataset</span><span class="p">,</span> <span class="n">header</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+
+<span class="n">ruta_shapefile</span> <span class="o">=</span> <span class="sa">r</span><span class="s2">&quot;C:\Users\johan\Downloads\MGN2021_MPIO_POLITICO\MGN_MPIO_POLITICO.shp&quot;</span>
+<span class="n">dataset_shapefile</span> <span class="o">=</span> <span class="n">gpd</span><span class="o">.</span><span class="n">read_file</span><span class="p">(</span><span class="n">ruta_shapefile</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="dataset-antioquia">
+<h2>Dataset Antioquia<a class="headerlink" href="#dataset-antioquia" title="Link to this heading">#</a></h2>
+<section id="estructura-general">
+<h3>Estructura general<a class="headerlink" href="#estructura-general" title="Link to this heading">#</a></h3>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">dataset</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="n">n</span><span class="o">=</span><span class="mi">5</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>NombreMunicipio</th>
+      <th>CodigoMunicipio</th>
+      <th>Ubicacion</th>
+      <th>NombreRegion</th>
+      <th>CodigoRegion</th>
+      <th>Año</th>
+      <th>NumeroCasos</th>
+      <th>TasaXMilHabitantes</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0</th>
+      <td>Abejorral</td>
+      <td>5002</td>
+      <td>POINT (-75.427045 5.79145)</td>
+      <td>ORIENTE</td>
+      <td>7</td>
+      <td>2005</td>
+      <td>146</td>
+      <td>7.2</td>
+    </tr>
+    <tr>
+      <th>1</th>
+      <td>Abriaquí</td>
+      <td>5004</td>
+      <td>POINT (-76.064563 6.63197)</td>
+      <td>OCCIDENTE</td>
+      <td>6</td>
+      <td>2005</td>
+      <td>13</td>
+      <td>4.8</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>Alejandría</td>
+      <td>5021</td>
+      <td>POINT (-75.141258 6.376923)</td>
+      <td>ORIENTE</td>
+      <td>7</td>
+      <td>2005</td>
+      <td>27</td>
+      <td>7.1</td>
+    </tr>
+    <tr>
+      <th>3</th>
+      <td>Amagá</td>
+      <td>5030</td>
+      <td>POINT (-75.703216 6.04063)</td>
+      <td>SUROESTE</td>
+      <td>8</td>
+      <td>2005</td>
+      <td>137</td>
+      <td>5.0</td>
+    </tr>
+    <tr>
+      <th>4</th>
+      <td>Amalfi</td>
+      <td>5031</td>
+      <td>POINT (-75.075028 6.907385)</td>
+      <td>NORDESTE</td>
+      <td>4</td>
+      <td>2005</td>
+      <td>112</td>
+      <td>5.5</td>
+    </tr>
+  </tbody>
+</table>
+</div></div></div>
+</div>
+</section>
+<section id="dataset-filtrado">
+<h3>Dataset filtrado<a class="headerlink" href="#dataset-filtrado" title="Link to this heading">#</a></h3>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">dataset_final</span><span class="o">=</span> <span class="n">dataset</span><span class="p">[[</span><span class="s1">&#39;NombreMunicipio&#39;</span><span class="p">,</span> <span class="s1">&#39;CodigoMunicipio&#39;</span><span class="p">,</span> <span class="s1">&#39;NombreRegion&#39;</span><span class="p">,</span> <span class="s1">&#39;Año&#39;</span><span class="p">,</span> <span class="s1">&#39;NumeroCasos&#39;</span><span class="p">,</span> <span class="s1">&#39;TasaXMilHabitantes&#39;</span><span class="p">]]</span>
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">dataset_final</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="n">n</span><span class="o">=</span><span class="mi">5</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>NombreMunicipio</th>
+      <th>CodigoMunicipio</th>
+      <th>NombreRegion</th>
+      <th>Año</th>
+      <th>NumeroCasos</th>
+      <th>TasaXMilHabitantes</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0</th>
+      <td>Abejorral</td>
+      <td>5002</td>
+      <td>ORIENTE</td>
+      <td>2005</td>
+      <td>146</td>
+      <td>7.2</td>
+    </tr>
+    <tr>
+      <th>1</th>
+      <td>Abriaquí</td>
+      <td>5004</td>
+      <td>OCCIDENTE</td>
+      <td>2005</td>
+      <td>13</td>
+      <td>4.8</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>Alejandría</td>
+      <td>5021</td>
+      <td>ORIENTE</td>
+      <td>2005</td>
+      <td>27</td>
+      <td>7.1</td>
+    </tr>
+    <tr>
+      <th>3</th>
+      <td>Amagá</td>
+      <td>5030</td>
+      <td>SUROESTE</td>
+      <td>2005</td>
+      <td>137</td>
+      <td>5.0</td>
+    </tr>
+    <tr>
+      <th>4</th>
+      <td>Amalfi</td>
+      <td>5031</td>
+      <td>NORDESTE</td>
+      <td>2005</td>
+      <td>112</td>
+      <td>5.5</td>
+    </tr>
+  </tbody>
+</table>
+</div></div></div>
+</div>
+<section id="naturaleza-de-las-variables">
+<h4>Naturaleza de las variables<a class="headerlink" href="#naturaleza-de-las-variables" title="Link to this heading">#</a></h4>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Número de observaciones (filas):&quot;</span><span class="p">,</span> <span class="n">dataset_final</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Número de variables (columnas):&quot;</span><span class="p">,</span> <span class="n">dataset_final</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">1</span><span class="p">])</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="n">dataset_final</span><span class="o">.</span><span class="n">dtypes</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Número de observaciones (filas): 2125
+Número de variables (columnas): 6
+NombreMunicipio        object
+CodigoMunicipio         int64
+NombreRegion           object
+Año                     int64
+NumeroCasos             int64
+TasaXMilHabitantes    float64
+dtype: object
+</pre></div>
+</div>
+</div>
+</div>
+<p><strong>Dimensión del dataset</strong></p>
+<ul class="simple">
+<li><p><strong>Filas (observaciones):</strong> 2125<br />
+Cada fila representa un registro único de mortalidad asociado a un municipio y a un año específico del departamento de Antioquia.</p></li>
+<li><p><strong>Columnas (variables):</strong> 6<br />
+Son los atributos que describen cada registro: identificación del municipio, año, número de defunciones, tasa de mortalidad, entre otros.</p></li>
+</ul>
+<p><strong>Naturaleza de las variables</strong></p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Variable</p></th>
+<th class="head"><p>Tipo</p></th>
+<th class="head"><p>Descripción</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>NombreMunicipio</strong></p></td>
+<td><p>Texto (object)</p></td>
+<td><p>Nombre oficial de cada municipio.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>CodigoMunicipio</strong></p></td>
+<td><p>Entero (int64)</p></td>
+<td><p>Código numérico de 5 dígitos que identifica de manera única cada municipio (DIVIPOLA).</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>NombreRegion</strong></p></td>
+<td><p>Texto (object)</p></td>
+<td><p>Nombre de las subregiones del departamento</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Año</strong></p></td>
+<td><p>Entero (int64)</p></td>
+<td><p>Año de referencia del registro de mortalidad.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>NumeroCasos</strong></p></td>
+<td><p>Entero (int64)</p></td>
+<td><p>Número de casos de defunción ocurridos en el municipio durante el año correspondiente.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>TasaXMilHabitantes</strong></p></td>
+<td><p>Numérico continuo (float64)</p></td>
+<td><p>Tasa de mortalidad que indica el número de fallecimientos por cada mil habitantes.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="porcentaje-de-nulos">
+<h4>Porcentaje de nulos<a class="headerlink" href="#porcentaje-de-nulos" title="Link to this heading">#</a></h4>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">total</span> <span class="o">=</span> <span class="nb">len</span><span class="p">(</span><span class="n">dataset_final</span><span class="p">)</span>
+<span class="n">null_counts</span> <span class="o">=</span> <span class="n">dataset_final</span><span class="o">.</span><span class="n">isna</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
+<span class="n">null_percent</span> <span class="o">=</span> <span class="p">(</span><span class="n">null_counts</span> <span class="o">/</span> <span class="n">total</span><span class="p">)</span> <span class="o">*</span> <span class="mi">100</span>
+
+
+<span class="n">missing_summary</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">({</span>
+    <span class="s2">&quot;Nulos&quot;</span><span class="p">:</span> <span class="n">null_counts</span><span class="p">,</span>
+    <span class="s2">&quot;Porcentaje (%)&quot;</span><span class="p">:</span> <span class="n">null_percent</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span>
+<span class="p">})</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">missing_summary</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>                    Nulos  Porcentaje (%)
+NombreMunicipio         0             0.0
+CodigoMunicipio         0             0.0
+NombreRegion            0             0.0
+Año                     0             0.0
+NumeroCasos             0             0.0
+TasaXMilHabitantes      0             0.0
+</pre></div>
+</div>
+</div>
+</div>
+<p><strong>Interpretación</strong></p>
+<ul class="simple">
+<li><p>Ninguna de las variables contiene valores nulos, por lo que el dataset está <strong>completo al 100 %</strong>.</p></li>
+<li><p>Este resultado garantiza que <strong>no es necesario aplicar técnicas de imputación o limpieza por datos faltantes</strong>, y que se puede proceder directamente a los análisis estadísticos y geoespaciales.</p></li>
+</ul>
+</section>
+</section>
+</section>
+<section id="exploracion-de-categorias-de-la-variable-nombremunicipio">
+<h2>Exploración de categorías de la variable <em>NombreMunicipio</em><a class="headerlink" href="#exploracion-de-categorias-de-la-variable-nombremunicipio" title="Link to this heading">#</a></h2>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">col</span> <span class="o">=</span> <span class="s1">&#39;NombreMunicipio&#39;</span>
+
+<span class="n">num_cats</span> <span class="o">=</span> <span class="n">dataset</span><span class="p">[</span><span class="n">col</span><span class="p">]</span><span class="o">.</span><span class="n">nunique</span><span class="p">()</span>
+
+<span class="n">categorias</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span>
+    <span class="nb">sorted</span><span class="p">(</span><span class="n">dataset</span><span class="p">[</span><span class="n">col</span><span class="p">]</span><span class="o">.</span><span class="n">unique</span><span class="p">()),</span>
+    <span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="sa">f</span><span class="s1">&#39;Categorías únicas de </span><span class="si">{</span><span class="n">col</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">]</span>
+<span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Número de categorías en la variable </span><span class="si">{</span><span class="n">col</span><span class="si">}</span><span class="s2">: </span><span class="si">{</span><span class="n">num_cats</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;</span><span class="se">\n</span><span class="s2">Listado de categorías:&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">categorias</span><span class="o">.</span><span class="n">to_string</span><span class="p">(</span><span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">))</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Número de categorías en la variable NombreMunicipio: 125
+
+Listado de categorías:
+Categorías únicas de NombreMunicipio
+                           Abejorral
+                            Abriaquí
+                          Alejandría
+                               Amagá
+                              Amalfi
+                               Andes
+                         Angelópolis
+                           Angostura
+                               Anorí
+                                Anzá
+                            Apartadó
+                           Arboletes
+                             Argelia
+                             Armenia
+                             Barbosa
+                               Bello
+                             Belmira
+                             Betania
+                             Betulia
+                             Briceño
+                            Buriticá
+                             Caicedo
+                              Caldas
+                          Campamento
+                            Caracolí
+                           Caramanta
+                              Carepa
+                            Carolina
+                            Caucasia
+                         Cañasgordas
+                           Chigorodó
+                            Cisneros
+                      Ciudad Bolívar
+                             Cocorná
+                          Concepción
+                           Concordia
+                          Copacabana
+                             Cáceres
+                             Dabeiba
+                           Donmatías
+                             Ebéjico
+                            El Bagre
+                El Carmen de Viboral
+                            El Peñol
+                           El Retiro
+                        El Santuario
+                          Entrerríos
+                            Envigado
+                            Fredonia
+                            Frontino
+                             Giraldo
+                           Girardota
+                             Granada
+                           Guadalupe
+                              Guarne
+                             Guatapé
+                         Gómez Plata
+                           Heliconia
+                            Hispania
+                              Itagüí
+                             Ituango
+                              Jardín
+                              Jericó
+                             La Ceja
+                         La Estrella
+                          La Pintada
+                            La Unión
+                            Liborina
+                               Maceo
+                           Marinilla
+                            Medellín
+                          Montebello
+                             Murindó
+                              Mutatá
+                              Nariño
+                               Nechí
+                             Necoclí
+                               Olaya
+                               Peque
+                         Pueblorrico
+                       Puerto Berrío
+                         Puerto Nare
+                      Puerto Triunfo
+                            Remedios
+                            Rionegro
+                         Sabanalarga
+                            Sabaneta
+                              Salgar
+              San Andrés de Cuerquia
+                          San Carlos
+                       San Francisco
+                        San Jerónimo
+              San José de La Montaña
+                   San Juan de Urabá
+                            San Luis
+           San Pedro de Los Milagros
+                  San Pedro de Urabá
+                          San Rafael
+                           San Roque
+                         San Vicente
+                       Santa Bárbara
+               Santa Fe de Antioquia
+                  Santa Rosa de Osos
+                       Santo Domingo
+                             Segovia
+                              Sonsón
+                            Sopetrán
+                              Tarazá
+                               Tarso
+                            Titiribí
+                              Toledo
+                               Turbo
+                             Támesis
+                             Uramita
+                               Urrao
+                            Valdivia
+                          Valparaíso
+                             Vegachí
+                             Venecia
+                    Vigía del Fuerte
+                                Yalí
+                             Yarumal
+                             Yolombó
+                               Yondó
+                            Zaragoza
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="exploracion-de-categorias-de-la-variable-ano">
+<h2>Exploración de categorías de la variable <em>Año</em><a class="headerlink" href="#exploracion-de-categorias-de-la-variable-ano" title="Link to this heading">#</a></h2>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">col</span> <span class="o">=</span> <span class="s1">&#39;Año&#39;</span>
+
+<span class="n">num_cats</span> <span class="o">=</span> <span class="n">dataset</span><span class="p">[</span><span class="n">col</span><span class="p">]</span><span class="o">.</span><span class="n">nunique</span><span class="p">()</span>
+
+<span class="n">categorias</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span>
+    <span class="nb">sorted</span><span class="p">(</span><span class="n">dataset</span><span class="p">[</span><span class="n">col</span><span class="p">]</span><span class="o">.</span><span class="n">unique</span><span class="p">()),</span>
+    <span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="sa">f</span><span class="s1">&#39;Categorías únicas de </span><span class="si">{</span><span class="n">col</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">]</span>
+<span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Número de categorías en la variable </span><span class="si">{</span><span class="n">col</span><span class="si">}</span><span class="s2">: </span><span class="si">{</span><span class="n">num_cats</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;</span><span class="se">\n</span><span class="s2">Listado de categorías:&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">categorias</span><span class="o">.</span><span class="n">to_string</span><span class="p">(</span><span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">))</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Número de categorías en la variable Año: 17
+
+Listado de categorías:
+ Categorías únicas de Año
+                     2005
+                     2006
+                     2007
+                     2008
+                     2009
+                     2010
+                     2011
+                     2012
+                     2013
+                     2014
+                     2015
+                     2016
+                     2017
+                     2018
+                     2019
+                     2020
+                     2021
+</pre></div>
+</div>
+</div>
+</div>
+<section id="estadistica-descriptiva-de-numerocasos">
+<h3>Estadistica descriptiva de NumeroCasos<a class="headerlink" href="#estadistica-descriptiva-de-numerocasos" title="Link to this heading">#</a></h3>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">dataset</span><span class="p">[</span><span class="s1">&#39;NumeroCasos&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">describe</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>count     2125.000000
+mean       253.089412
+std       1236.810676
+min          5.000000
+25%         42.000000
+50%         82.000000
+75%        157.000000
+max      21917.000000
+Name: NumeroCasos, dtype: float64
+</pre></div>
+</div>
+</div>
+</div>
+<p><strong>Interpretación</strong></p>
+<p>La variable <code class="docutils literal notranslate"><span class="pre">NumeroCasos</span></code> corresponde al <strong>número absoluto de defunciones por municipio y año</strong>.<br />
+El promedio es de <strong>253 defunciones</strong>, pero con una <strong>alta dispersión</strong> (desviación estándar ≈1.237), lo que refleja fuertes diferencias entre municipios.<br />
+El 50 % de los registros tiene <strong>82 casos o menos</strong>, mientras que el valor máximo (≈21.900) evidencia la presencia de <strong>outliers</strong>, asociados a municipios de gran tamaño como Medellín.<br />
+Estos datos muestran una distribución <strong>marcadamente sesgada a la derecha</strong>, donde pocos municipios concentran la mayor parte de las muertes.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>
+</pre></div>
+</div>
+</section>
+<section id="estadistica-descriptiva-de-tasaxmilhabitantes">
+<h3>Estadistica descriptiva de TasaXMilHabitantes<a class="headerlink" href="#estadistica-descriptiva-de-tasaxmilhabitantes" title="Link to this heading">#</a></h3>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">dataset</span><span class="p">[</span><span class="s1">&#39;TasaXMilHabitantes&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">describe</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>count    2125.000000
+mean        5.007059
+std         1.401522
+min         0.800000
+25%         4.100000
+50%         4.800000
+75%         5.700000
+max        13.700000
+Name: TasaXMilHabitantes, dtype: float64
+</pre></div>
+</div>
+</div>
+</div>
+<p><strong>Interpretación</strong></p>
+<ul class="simple">
+<li><p>En promedio, los municipios registran <strong>5 fallecimientos por cada mil habitantes</strong>, con una dispersión moderada (desviación estándar ≈ 1.4).</p></li>
+<li><p>La <strong>mediana de 4.8</strong> es cercana a la media, lo que sugiere una distribución relativamente simétrica para la mayoría de los casos.</p></li>
+<li><p>El <strong>rango intercuartílico</strong> (Q3 – Q1) es de 1.6, lo que indica que el 50 % central de los municipios presenta tasas entre <strong>4.1 y 5.7 muertes por mil habitantes</strong>.</p></li>
+<li><p>El <strong>mínimo de 0.8</strong> corresponde a municipios con mortalidad muy baja, mientras que el <strong>máximo de 13.7</strong> es considerablemente superior al promedio, evidenciando la presencia de municipios con mortalidad anormalmente alta (posibles outliers) que ameritan revisión específica.</p></li>
+</ul>
+<p>En conjunto, estos resultados indican que la mayor parte de los municipios de Antioquia se concentra alrededor de una mortalidad cercana a <strong>5 muertes por mil habitantes</strong>, aunque existen algunos casos con tasas mucho más elevadas que pueden influir en la planificación en salud pública.</p>
+</section>
+<section id="distribucion-de-tasaxmilhabitantes">
+<h3>Distribución de TasaXMilHabitantes<a class="headerlink" href="#distribucion-de-tasaxmilhabitantes" title="Link to this heading">#</a></h3>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">plt</span><span class="o">.</span><span class="n">figure</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">8</span><span class="p">,</span> <span class="mi">5</span><span class="p">))</span>
+
+<span class="n">sns</span><span class="o">.</span><span class="n">histplot</span><span class="p">(</span>
+    <span class="n">dataset</span><span class="p">[</span><span class="s1">&#39;TasaXMilHabitantes&#39;</span><span class="p">],</span>
+    <span class="n">bins</span><span class="o">=</span><span class="mi">20</span><span class="p">,</span>
+    <span class="n">kde</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
+    <span class="n">color</span><span class="o">=</span><span class="s1">&#39;skyblue&#39;</span><span class="p">,</span>
+    <span class="n">edgecolor</span><span class="o">=</span><span class="s1">&#39;black&#39;</span>
+<span class="p">)</span>
+
+<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s1">&#39;Tasa de mortalidad (por mil habitantes)&#39;</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s1">&#39;Densidad&#39;</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s1">&#39;Distribución de Tasa de Mortalidad&#39;</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<img alt="_images/6dbd9afac13e644b4e3eedf8a474afd413bf13de559a466a7317bfa660c99ce1.png" src="_images/6dbd9afac13e644b4e3eedf8a474afd413bf13de559a466a7317bfa660c99ce1.png" />
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">data</span> <span class="o">=</span> <span class="n">dataset</span><span class="p">[</span><span class="s1">&#39;TasaXMilHabitantes&#39;</span><span class="p">]</span>
+
+<span class="n">stat</span><span class="p">,</span> <span class="n">p</span> <span class="o">=</span> <span class="n">shapiro</span><span class="p">(</span><span class="n">data</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Estadístico Shapiro-Wilk: </span><span class="si">{</span><span class="n">stat</span><span class="si">:</span><span class="s2">.4f</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;p-valor: </span><span class="si">{</span><span class="n">p</span><span class="si">:</span><span class="s2">.4f</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+
+<span class="k">if</span> <span class="n">p</span> <span class="o">&gt;</span> <span class="mf">0.05</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;No se rechaza H0: los datos siguen una distribución normal.&quot;</span><span class="p">)</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Se rechaza H0: los datos no siguen una distribución normal.&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Estadístico Shapiro-Wilk: 0.9600
+p-valor: 0.0000
+Se rechaza H0: los datos no siguen una distribución normal.
+</pre></div>
+</div>
+</div>
+</div>
+<p><strong>Evaluación de normalidad de la variable TasaXMilHabitantes</strong></p>
+<p>Se elaboró un histograma de la tasa de mortalidad con una curva de densidad ajustada. La distribución muestra una <strong>forma acampanada aproximada</strong>, aunque con <strong>ligera asimetría hacia la derecha (cola larga en valores altos)</strong>. Esto sugiere que, si bien la mayor parte de los municipios se concentra entre 4 y 6 muertes por mil habitantes, <strong>existen casos con tasas elevadas que alejan los datos de una distribución normal perfecta</strong>.</p>
+</section>
+<section id="prueba-analitica-shapirowilk">
+<h3>Prueba analítica: Shapiro–Wilk<a class="headerlink" href="#prueba-analitica-shapirowilk" title="Link to this heading">#</a></h3>
+<p>Se aplicó la prueba de Shapiro–Wilk para comprobar de manera estadística la hipótesis de normalidad:</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Estadístico</p></th>
+<th class="head text-right"><p>p-valor</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>0.9600</p></td>
+<td class="text-right"><p>0.0000</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Con un <strong>p-valor &lt; 0.05</strong>, se <strong>rechaza la hipótesis nula de normalidad</strong>.<br />
+Esto confirma que la variable <strong>no sigue una distribución normal</strong>.</p>
+</section>
+<section id="analisis-de-outliers">
+<h3>Analisis de Outliers<a class="headerlink" href="#analisis-de-outliers" title="Link to this heading">#</a></h3>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">sns</span><span class="o">.</span><span class="n">set_theme</span><span class="p">(</span><span class="n">style</span><span class="o">=</span><span class="s2">&quot;whitegrid&quot;</span><span class="p">)</span>
+
+<span class="n">plt</span><span class="o">.</span><span class="n">figure</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">8</span><span class="p">,</span><span class="mi">5</span><span class="p">))</span>
+
+<span class="n">sns</span><span class="o">.</span><span class="n">boxplot</span><span class="p">(</span>
+    <span class="n">x</span><span class="o">=</span><span class="n">dataset</span><span class="p">[</span><span class="s1">&#39;TasaXMilHabitantes&#39;</span><span class="p">],</span>
+    <span class="n">color</span><span class="o">=</span><span class="s2">&quot;skyblue&quot;</span><span class="p">,</span>
+    <span class="n">fliersize</span><span class="o">=</span><span class="mi">6</span><span class="p">,</span>
+    <span class="n">linewidth</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span>
+    <span class="n">boxprops</span><span class="o">=</span><span class="p">{</span><span class="s2">&quot;edgecolor&quot;</span><span class="p">:</span> <span class="s2">&quot;black&quot;</span><span class="p">},</span>
+    <span class="n">medianprops</span><span class="o">=</span><span class="p">{</span><span class="s2">&quot;color&quot;</span><span class="p">:</span> <span class="s2">&quot;red&quot;</span><span class="p">,</span> <span class="s2">&quot;linewidth&quot;</span><span class="p">:</span> <span class="mi">2</span><span class="p">},</span>
+    <span class="n">whiskerprops</span><span class="o">=</span><span class="p">{</span><span class="s2">&quot;color&quot;</span><span class="p">:</span> <span class="s2">&quot;black&quot;</span><span class="p">,</span> <span class="s2">&quot;linewidth&quot;</span><span class="p">:</span> <span class="mf">1.5</span><span class="p">},</span>
+    <span class="n">capprops</span><span class="o">=</span><span class="p">{</span><span class="s2">&quot;color&quot;</span><span class="p">:</span> <span class="s2">&quot;black&quot;</span><span class="p">,</span> <span class="s2">&quot;linewidth&quot;</span><span class="p">:</span> <span class="mf">1.5</span><span class="p">}</span>
+<span class="p">)</span>
+
+<span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s2">&quot;Boxplot de Tasa de Mortalidad (por mil habitantes)&quot;</span><span class="p">,</span> <span class="n">fontsize</span><span class="o">=</span><span class="mi">14</span><span class="p">,</span> <span class="n">weight</span><span class="o">=</span><span class="s1">&#39;bold&#39;</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s2">&quot;&quot;</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s2">&quot;&quot;</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">tight_layout</span><span class="p">()</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<img alt="_images/eef97353d1b05119e86e58087332adb4ad1cb5d332bc92977a49f1af731feb93.png" src="_images/eef97353d1b05119e86e58087332adb4ad1cb5d332bc92977a49f1af731feb93.png" />
+</div>
+</div>
+<p><strong>Análisis de outliers en la tasa de mortalidad</strong></p>
+<p>Se elaboró un boxplot para identificar valores atípicos en la variable <strong>TasaXMilHabitantes</strong> (número de fallecimientos por cada mil habitantes).<br />
+Los principales hallazgos son:</p>
+<ul class="simple">
+<li><p><strong>Distribución central:</strong><br />
+La mayor parte de los municipios se encuentra entre los cuartiles 25 % y 75 %, es decir, entre aproximadamente <strong>4.1 y 5.7 muertes por mil habitantes</strong>.<br />
+La mediana (línea roja) se ubica cerca de <strong>4.8</strong>, lo que coincide con el análisis descriptivo previo.</p></li>
+<li><p><strong>Outliers (valores atípicos):</strong><br />
+Se observan puntos aislados a ambos lados del diagrama:</p>
+<ul>
+<li><p>En el extremo inferior, algunos municipios presentan tasas <strong>ligeramente inferiores a 2 muertes por mil habitantes</strong>, reflejando mortalidad muy baja.</p></li>
+<li><p>En el extremo superior, varios municipios superan el rango típico, con tasas que alcanzan e incluso superan <strong>12 muertes por mil habitantes</strong>, lo cual indica mortalidad inusualmente alta.</p></li>
+</ul>
+</li>
+<li><p><strong>Implicaciones:</strong><br />
+Estos valores atípicos pueden estar asociados a <strong>poblaciones muy pequeñas</strong>, donde pocos casos elevan la tasa, o a <strong>situaciones específicas</strong> como brotes de enfermedad, problemas de acceso a salud o envejecimiento poblacional.</p></li>
+</ul>
+</section>
+</section>
+<section id="dataset-shapefile">
+<h2>Dataset Shapefile<a class="headerlink" href="#dataset-shapefile" title="Link to this heading">#</a></h2>
+<p>Para el análisis espacial de la mortalidad en Antioquia se empleó un <strong>shapefile de límites municipales</strong> descargado desde el <strong>Geoportal del DANE</strong> (Departamento Administrativo Nacional de Estadística).<br />
+Este archivo cartográfico contiene la representación oficial y actualizada de la división político-administrativa de Colombia, incluyendo:</p>
+<ul class="simple">
+<li><p><strong>Geometrías (polígonos)</strong> de cada municipio, necesarias para la visualización geográfica en mapas.</p></li>
+<li><p><strong>Atributos de identificación</strong>, como el código único DIVIPOLA (<code class="docutils literal notranslate"><span class="pre">MPIO_CDPMP</span></code>) y el nombre del municipio (<code class="docutils literal notranslate"><span class="pre">MPIO_CNMBR</span></code>), que permiten relacionar las geometrías con las bases de datos estadísticos.</p></li>
+</ul>
+<p>El shapefile constituye la <strong>capa base geográfica</strong> que, al integrarse con la información de mortalidad, posibilita la creación de mapas coropléticos, la identificación de patrones espaciales y el análisis georreferenciado de las tasas de mortalidad en el departamento de Antioquia.</p>
+<section id="id1">
+<h3>Estructura general<a class="headerlink" href="#id1" title="Link to this heading">#</a></h3>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">dataset_shapefile</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="n">n</span><span class="o">=</span><span class="mi">3</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>DPTO_CCDGO</th>
+      <th>MPIO_CCDGO</th>
+      <th>MPIO_CDPMP</th>
+      <th>DPTO_CNMBR</th>
+      <th>MPIO_CNMBR</th>
+      <th>MPIO_CRSLC</th>
+      <th>MPIO_NAREA</th>
+      <th>MPIO_CSMBL</th>
+      <th>MPIO_VGNC</th>
+      <th>MPIO_TIPO</th>
+      <th>Shape_Leng</th>
+      <th>Shape_Area</th>
+      <th>geometry</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0</th>
+      <td>05</td>
+      <td>001</td>
+      <td>05001</td>
+      <td>ANTIOQUIA</td>
+      <td>MEDELLÍN</td>
+      <td>1965</td>
+      <td>374.812877</td>
+      <td>4</td>
+      <td>2021</td>
+      <td>MUNICIPIO</td>
+      <td>1.032546</td>
+      <td>0.030606</td>
+      <td>POLYGON ((-75.67 6.3736, -75.67 6.3736, -75.67...</td>
+    </tr>
+    <tr>
+      <th>1</th>
+      <td>05</td>
+      <td>002</td>
+      <td>05002</td>
+      <td>ANTIOQUIA</td>
+      <td>ABEJORRAL</td>
+      <td>1814</td>
+      <td>507.141095</td>
+      <td>4</td>
+      <td>2021</td>
+      <td>MUNICIPIO</td>
+      <td>1.158504</td>
+      <td>0.041384</td>
+      <td>POLYGON ((-75.469 5.9457, -75.469 5.9457, -75....</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>05</td>
+      <td>004</td>
+      <td>05004</td>
+      <td>ANTIOQUIA</td>
+      <td>ABRIAQUÍ</td>
+      <td>1912</td>
+      <td>296.894050</td>
+      <td>4</td>
+      <td>2021</td>
+      <td>MUNICIPIO</td>
+      <td>0.812183</td>
+      <td>0.024248</td>
+      <td>POLYGON ((-76.084 6.7505, -76.083 6.7505, -76....</td>
+    </tr>
+  </tbody>
+</table>
+</div></div></div>
+</div>
+</section>
+<section id="id2">
+<h3>Dataset filtrado<a class="headerlink" href="#id2" title="Link to this heading">#</a></h3>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">dataset_final_shapefile</span> <span class="o">=</span> <span class="n">dataset_shapefile</span><span class="p">[[</span><span class="s1">&#39;MPIO_CDPMP&#39;</span><span class="p">,</span> <span class="s1">&#39;MPIO_CNMBR&#39;</span><span class="p">,</span> <span class="s1">&#39;Shape_Leng&#39;</span><span class="p">,</span> <span class="s1">&#39;Shape_Area&#39;</span><span class="p">,</span> <span class="s1">&#39;geometry&#39;</span><span class="p">]]</span>
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">dataset_final_shapefile</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="n">n</span><span class="o">=</span><span class="mi">3</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>MPIO_CDPMP</th>
+      <th>MPIO_CNMBR</th>
+      <th>Shape_Leng</th>
+      <th>Shape_Area</th>
+      <th>geometry</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0</th>
+      <td>05001</td>
+      <td>MEDELLÍN</td>
+      <td>1.032546</td>
+      <td>0.030606</td>
+      <td>POLYGON ((-75.67 6.3736, -75.67 6.3736, -75.67...</td>
+    </tr>
+    <tr>
+      <th>1</th>
+      <td>05002</td>
+      <td>ABEJORRAL</td>
+      <td>1.158504</td>
+      <td>0.041384</td>
+      <td>POLYGON ((-75.469 5.9457, -75.469 5.9457, -75....</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>05004</td>
+      <td>ABRIAQUÍ</td>
+      <td>0.812183</td>
+      <td>0.024248</td>
+      <td>POLYGON ((-76.084 6.7505, -76.083 6.7505, -76....</td>
+    </tr>
+  </tbody>
+</table>
+</div></div></div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Número de observaciones (filas):&quot;</span><span class="p">,</span> <span class="n">dataset_final_shapefile</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Número de variables (columnas):&quot;</span><span class="p">,</span> <span class="n">dataset_final_shapefile</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">1</span><span class="p">])</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="n">dataset_final_shapefile</span><span class="o">.</span><span class="n">dtypes</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Número de observaciones (filas): 1121
+Número de variables (columnas): 5
+MPIO_CDPMP      object
+MPIO_CNMBR      object
+Shape_Leng     float64
+Shape_Area     float64
+geometry      geometry
+dtype: object
+</pre></div>
+</div>
+</div>
+</div>
+<p><strong>Homogeneización de tipos de datos para el cruce de información</strong></p>
+<p>Con el fin de realizar correctamente la unión entre la base de datos de mortalidad y el shapefile de límites municipales, se unificó el tipo de dato de las columnas que contienen el código del municipio.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">dataset_final</span><span class="p">[</span><span class="s1">&#39;CodigoMunicipio&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">dataset_final</span><span class="p">[</span><span class="s1">&#39;CodigoMunicipio&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="s1">&#39;int64&#39;</span><span class="p">)</span>
+<span class="n">dataset_final_shapefile</span><span class="p">[</span><span class="s1">&#39;MPIO_CDPMP&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">dataset_final_shapefile</span><span class="p">[</span><span class="s1">&#39;MPIO_CDPMP&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="s1">&#39;int64&#39;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+<p><strong>Integración de la información estadística y geográfica</strong></p>
+<p>Una vez estandarizados los tipos de datos de las claves de unión, se integraron los datos de mortalidad con la cartografía de límites municipales.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">df_merge</span> <span class="o">=</span> <span class="n">dataset_final</span><span class="o">.</span><span class="n">merge</span><span class="p">(</span><span class="n">dataset_final_shapefile</span><span class="p">,</span> <span class="n">left_on</span><span class="o">=</span><span class="s2">&quot;CodigoMunicipio&quot;</span><span class="p">,</span> <span class="n">right_on</span><span class="o">=</span><span class="s2">&quot;MPIO_CDPMP&quot;</span><span class="p">,</span> <span class="n">how</span><span class="o">=</span><span class="s2">&quot;inner&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">df_merge</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="n">n</span><span class="o">=</span><span class="mi">3</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>NombreMunicipio</th>
+      <th>CodigoMunicipio</th>
+      <th>NombreRegion</th>
+      <th>Año</th>
+      <th>NumeroCasos</th>
+      <th>TasaXMilHabitantes</th>
+      <th>MPIO_CDPMP</th>
+      <th>MPIO_CNMBR</th>
+      <th>Shape_Leng</th>
+      <th>Shape_Area</th>
+      <th>geometry</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0</th>
+      <td>Abejorral</td>
+      <td>5002</td>
+      <td>ORIENTE</td>
+      <td>2005</td>
+      <td>146</td>
+      <td>7.2</td>
+      <td>5002</td>
+      <td>ABEJORRAL</td>
+      <td>1.158504</td>
+      <td>0.041384</td>
+      <td>POLYGON ((-75.469 5.9457, -75.469 5.9457, -75....</td>
+    </tr>
+    <tr>
+      <th>1</th>
+      <td>Abriaquí</td>
+      <td>5004</td>
+      <td>OCCIDENTE</td>
+      <td>2005</td>
+      <td>13</td>
+      <td>4.8</td>
+      <td>5004</td>
+      <td>ABRIAQUÍ</td>
+      <td>0.812183</td>
+      <td>0.024248</td>
+      <td>POLYGON ((-76.084 6.7505, -76.083 6.7505, -76....</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>Alejandría</td>
+      <td>5021</td>
+      <td>ORIENTE</td>
+      <td>2005</td>
+      <td>27</td>
+      <td>7.1</td>
+      <td>5021</td>
+      <td>ALEJANDRÍA</td>
+      <td>0.705200</td>
+      <td>0.010535</td>
+      <td>POLYGON ((-75.033 6.4159, -75.033 6.4158, -75....</td>
+    </tr>
+  </tbody>
+</table>
+</div></div></div>
+</div>
+</section>
+</section>
+<section id="conversion-a-geodataframe">
+<h2>Conversión a GeoDataFrame<a class="headerlink" href="#conversion-a-geodataframe" title="Link to this heading">#</a></h2>
+<p>Tras integrar la información estadística con el shapefile, el siguiente paso fue asegurar que el conjunto de datos resultante se reconozca como un <strong>GeoDataFrame</strong>, estructura necesaria para los análisis y visualizaciones espaciales.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">df_merge</span> <span class="o">=</span> <span class="n">gpd</span><span class="o">.</span><span class="n">GeoDataFrame</span><span class="p">(</span>
+    <span class="n">df_merge</span><span class="p">,</span>
+    <span class="n">geometry</span><span class="o">=</span><span class="s1">&#39;geometry&#39;</span><span class="p">,</span>
+    <span class="n">crs</span><span class="o">=</span><span class="n">dataset_final_shapefile</span><span class="o">.</span><span class="n">crs</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+<section id="mapa-base-de-antioquia-municipios">
+<h3>Mapa base de Antioquia – Municipios<a class="headerlink" href="#mapa-base-de-antioquia-municipios" title="Link to this heading">#</a></h3>
+<p>Se generó un mapa base que representa los <strong>límites municipales de Antioquia</strong> a partir del <code class="docutils literal notranslate"><span class="pre">GeoDataFrame</span></code> previamente creado.<br />
+En esta visualización se muestran únicamente las geometrías de los municipios con relleno blanco y bordes negros, con el objetivo de ver si el merge fue exitoso.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span> <span class="mi">12</span><span class="p">))</span>
+
+<span class="n">df_merge</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span>
+    <span class="n">ax</span><span class="o">=</span><span class="n">ax</span><span class="p">,</span>
+    <span class="n">color</span><span class="o">=</span><span class="s1">&#39;white&#39;</span><span class="p">,</span>
+    <span class="n">edgecolor</span><span class="o">=</span><span class="s1">&#39;black&#39;</span><span class="p">,</span>
+    <span class="n">linewidth</span><span class="o">=</span><span class="mf">0.5</span>
+<span class="p">)</span>
+
+<span class="n">ax</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span><span class="s2">&quot;Mapa de Antioquia - Municipios&quot;</span><span class="p">,</span> <span class="n">fontsize</span><span class="o">=</span><span class="mi">16</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">axis</span><span class="p">(</span><span class="s1">&#39;off&#39;</span><span class="p">)</span>
+
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<img alt="_images/3dd20633cdde22bf743f434477959f794d96ebcc9dc05c67fdb88fd86880aa16.png" src="_images/3dd20633cdde22bf743f434477959f794d96ebcc9dc05c67fdb88fd86880aa16.png" />
+</div>
+</div>
+</section>
+<section id="distribucion-espacial-de-la-tasa-de-mortalidad-en-antioquia">
+<h3>Distribución espacial de la tasa de mortalidad en Antioquia<a class="headerlink" href="#distribucion-espacial-de-la-tasa-de-mortalidad-en-antioquia" title="Link to this heading">#</a></h3>
+<p>Realizamos un <strong>mapa coroplético</strong> que muestra la variable <code class="docutils literal notranslate"><span class="pre">TasaXMilHabitantes</span></code>, indicadora del número de fallecimientos por cada mil habitantes en cada municipio de Antioquia.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span> <span class="mi">12</span><span class="p">))</span>
+
+<span class="n">df_merge</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span>
+    <span class="n">column</span><span class="o">=</span><span class="s1">&#39;TasaXMilHabitantes&#39;</span><span class="p">,</span>
+    <span class="n">cmap</span><span class="o">=</span><span class="s1">&#39;Reds&#39;</span><span class="p">,</span>
+    <span class="n">linewidth</span><span class="o">=</span><span class="mf">0.3</span><span class="p">,</span>
+    <span class="n">edgecolor</span><span class="o">=</span><span class="s1">&#39;black&#39;</span><span class="p">,</span>
+    <span class="n">legend</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
+    <span class="n">ax</span><span class="o">=</span><span class="n">ax</span>
+<span class="p">)</span>
+
+<span class="n">ax</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span><span class="s1">&#39;Mortalidad en Antioquia por municipio&#39;</span><span class="p">,</span> <span class="n">fontsize</span><span class="o">=</span><span class="mi">16</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">axis</span><span class="p">(</span><span class="s1">&#39;off&#39;</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<img alt="_images/28436a29e43ed2016dc75e9f720106a49f18464b95c3ba068d86eda53b1d2116.png" src="_images/28436a29e43ed2016dc75e9f720106a49f18464b95c3ba068d86eda53b1d2116.png" />
+</div>
+</div>
+</section>
+<section id="interpretacion-del-mapa-de-mortalidad-en-antioquia">
+<h3>Interpretación del mapa de mortalidad en Antioquia<a class="headerlink" href="#interpretacion-del-mapa-de-mortalidad-en-antioquia" title="Link to this heading">#</a></h3>
+<p>El mapa coroplético muestra la <strong>tasa de mortalidad por mil habitantes</strong> en cada municipio de Antioquia.<br />
+La escala de colores en tonos rojos permite identificar patrones espaciales relevantes:</p>
+<ul class="simple">
+<li><p><strong>Predominio de valores intermedios:</strong><br />
+La mayoría de los municipios presentan tasas entre <strong>4 y 6 muertes por mil habitantes</strong>, lo que coincide con la media y la mediana observadas en el análisis descriptivo.</p></li>
+<li><p><strong>Municipios con tasas elevadas:</strong><br />
+Zonas con color rojo más oscuro superan las <strong>8 muertes por mil habitantes</strong> e incluso alcanzan valores cercanos a <strong>12–13 muertes por mil habitantes</strong>.</p></li>
+<li><p><strong>Municipios con tasas bajas:</strong><br />
+Áreas en tonos más claros (blanco–rosado) reflejan tasas <strong>menores a 4 muertes por mil habitantes</strong>, lo que puede indicar poblaciones más jóvenes, buenas condiciones sanitarias o años con baja incidencia de enfermedades graves.</p></li>
+</ul>
+<section id="municipios-con-mayor-promedio-de-mortalidad">
+<h4>Municipios con mayor promedio de mortalidad<a class="headerlink" href="#municipios-con-mayor-promedio-de-mortalidad" title="Link to this heading">#</a></h4>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">top5</span> <span class="o">=</span> <span class="p">(</span>
+    <span class="n">df_merge</span>
+    <span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s1">&#39;NombreMunicipio&#39;</span><span class="p">)[</span><span class="s1">&#39;TasaXMilHabitantes&#39;</span><span class="p">]</span>
+    <span class="o">.</span><span class="n">mean</span><span class="p">()</span>
+    <span class="o">.</span><span class="n">nlargest</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span>
+    <span class="o">.</span><span class="n">reset_index</span><span class="p">()</span>
+<span class="p">)</span>
+
+<span class="n">plt</span><span class="o">.</span><span class="n">figure</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">8</span><span class="p">,</span><span class="mi">5</span><span class="p">))</span>
+<span class="n">sns</span><span class="o">.</span><span class="n">barplot</span><span class="p">(</span>
+    <span class="n">data</span><span class="o">=</span><span class="n">top5</span><span class="p">,</span>
+    <span class="n">x</span><span class="o">=</span><span class="s1">&#39;TasaXMilHabitantes&#39;</span><span class="p">,</span>
+    <span class="n">y</span><span class="o">=</span><span class="s1">&#39;NombreMunicipio&#39;</span><span class="p">,</span>
+    <span class="n">palette</span><span class="o">=</span><span class="s1">&#39;Reds_r&#39;</span>
+<span class="p">)</span>
+
+<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s1">&#39;&#39;</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s1">&#39;&#39;</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s1">&#39;Top 5 municipios con mayor promedio de tasa de mortalidad&#39;</span><span class="p">,</span> <span class="n">fontsize</span><span class="o">=</span><span class="mi">14</span><span class="p">,</span> <span class="n">weight</span><span class="o">=</span><span class="s1">&#39;bold&#39;</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">tight_layout</span><span class="p">()</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<img alt="_images/9178d96aa9bb0424b94d43c71f36aa4196e623e9d9f2fdf8f2060e241057da98.png" src="_images/9178d96aa9bb0424b94d43c71f36aa4196e623e9d9f2fdf8f2060e241057da98.png" />
+</div>
+</div>
+<p><strong>Análisis del Top de municipios con mayor promedio de tasa de mortalidad</strong></p>
+<p>El gráfico presenta los municipios de Antioquia con los <strong>mayores promedios de la variable <code class="docutils literal notranslate"><span class="pre">TasaXMilHabitantes</span></code></strong>.</p>
+<ul class="simple">
+<li><p><strong>Cisneros y Valdivia</strong> encabezan la lista, con promedios cercanos a <strong>8 muertes por mil habitantes</strong>, lo que los ubica claramente por encima del promedio departamental (~5 muertes por mil).</p></li>
+<li><p><strong>Tarazá, Carolina y Puerto Berrío</strong> también se destacan con valores superiores a <strong>7 muertes por mil habitantes</strong>, reflejando mortalidad relativamente alta de manera constante a lo largo de los años.</p></li>
+<li><p>Aunque otros municipios como <strong>Jardín, Caracolí, Venecia, Ciudad Bolívar y Angelópolis</strong> también registran tasas elevadas, sus promedios se sitúan en un rango ligeramente menor (alrededor de <strong>6 a 7 muertes por mil habitantes</strong>).</p></li>
+</ul>
+</section>
+<section id="municipios-con-menor-promedio-de-mortalidad">
+<h4>Municipios con menor promedio de mortalidad<a class="headerlink" href="#municipios-con-menor-promedio-de-mortalidad" title="Link to this heading">#</a></h4>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">top5bajos</span> <span class="o">=</span> <span class="p">(</span>
+    <span class="n">df_merge</span>
+    <span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s1">&#39;NombreMunicipio&#39;</span><span class="p">)[</span><span class="s1">&#39;TasaXMilHabitantes&#39;</span><span class="p">]</span>
+    <span class="o">.</span><span class="n">mean</span><span class="p">()</span>
+    <span class="o">.</span><span class="n">nsmallest</span><span class="p">(</span><span class="mi">5</span><span class="p">)</span>
+    <span class="o">.</span><span class="n">reset_index</span><span class="p">()</span>
+<span class="p">)</span>
+
+<span class="n">plt</span><span class="o">.</span><span class="n">figure</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">8</span><span class="p">,</span><span class="mi">5</span><span class="p">))</span>
+<span class="n">sns</span><span class="o">.</span><span class="n">barplot</span><span class="p">(</span>
+    <span class="n">data</span><span class="o">=</span><span class="n">top5bajos</span><span class="p">,</span>
+    <span class="n">x</span><span class="o">=</span><span class="s1">&#39;TasaXMilHabitantes&#39;</span><span class="p">,</span>
+    <span class="n">y</span><span class="o">=</span><span class="s1">&#39;NombreMunicipio&#39;</span><span class="p">,</span>
+    <span class="n">palette</span><span class="o">=</span><span class="s1">&#39;Blues&#39;</span>
+<span class="p">)</span>
+
+<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s1">&#39;&#39;</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s1">&#39;&#39;</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s1">&#39;Top 5 municipios con menor promedio de tasa de mortalidad&#39;</span><span class="p">,</span> <span class="n">fontsize</span><span class="o">=</span><span class="mi">14</span><span class="p">,</span> <span class="n">weight</span><span class="o">=</span><span class="s1">&#39;bold&#39;</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">tight_layout</span><span class="p">()</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<img alt="_images/b5c19b56a00a1c389d49298832f066f1ee197253304808d658269ce8a212a71a.png" src="_images/b5c19b56a00a1c389d49298832f066f1ee197253304808d658269ce8a212a71a.png" />
+</div>
+</div>
+<p><strong>Análisis del Top de municipios con menor promedio de tasa de mortalidad</strong></p>
+<ul class="simple">
+<li><p><strong>Vigía del Fuerte</strong> registra el promedio más bajo, cercano a <strong>1.6 muertes por mil habitantes</strong>, lo que lo sitúa muy por debajo del promedio departamental (~5).</p></li>
+<li><p><strong>Murindó</strong> presenta un valor ligeramente superior (~2.5), seguido por <strong>San Juan de Urabá</strong>, <strong>Peque</strong> y <strong>Arboletes</strong>, cuyos promedios se ubican entre <strong>3.0 y 3.5 muertes por mil habitantes</strong>.</p></li>
+<li><p>Estos valores son <strong>significativamente inferiores</strong> al rango intercuartílico principal (4.1 – 5.7) observado en el análisis descriptivo.</p></li>
+</ul>
+</section>
+</section>
+<section id="promedio-de-mortalidad-por-subregion-en-antioquia">
+<h3>Promedio de mortalidad por subregión en Antioquia<a class="headerlink" href="#promedio-de-mortalidad-por-subregion-en-antioquia" title="Link to this heading">#</a></h3>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">region_promedio</span> <span class="o">=</span> <span class="p">(</span>
+    <span class="n">df_merge</span>
+    <span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s1">&#39;NombreRegion&#39;</span><span class="p">,</span> <span class="n">as_index</span><span class="o">=</span><span class="kc">False</span><span class="p">)[</span><span class="s1">&#39;TasaXMilHabitantes&#39;</span><span class="p">]</span>
+    <span class="o">.</span><span class="n">mean</span><span class="p">()</span>
+<span class="p">)</span>
+
+<span class="n">gdf_regiones</span> <span class="o">=</span> <span class="n">df_merge</span><span class="o">.</span><span class="n">dissolve</span><span class="p">(</span><span class="n">by</span><span class="o">=</span><span class="s1">&#39;NombreRegion&#39;</span><span class="p">,</span> <span class="n">as_index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+
+<span class="n">gdf_regiones</span> <span class="o">=</span> <span class="n">gdf_regiones</span><span class="p">[[</span><span class="s1">&#39;NombreRegion&#39;</span><span class="p">,</span> <span class="s1">&#39;geometry&#39;</span><span class="p">]]</span>\
+    <span class="o">.</span><span class="n">merge</span><span class="p">(</span><span class="n">region_promedio</span><span class="p">,</span> <span class="n">on</span><span class="o">=</span><span class="s1">&#39;NombreRegion&#39;</span><span class="p">)</span>
+
+<span class="n">gdf_regiones</span><span class="p">[</span><span class="s1">&#39;centroid&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">gdf_regiones</span><span class="o">.</span><span class="n">geometry</span><span class="o">.</span><span class="n">centroid</span>
+
+<span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span> <span class="mi">12</span><span class="p">))</span>
+<span class="n">gdf_regiones</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span>
+    <span class="n">column</span><span class="o">=</span><span class="s1">&#39;TasaXMilHabitantes&#39;</span><span class="p">,</span>
+    <span class="n">cmap</span><span class="o">=</span><span class="s1">&#39;YlOrRd&#39;</span><span class="p">,</span>
+    <span class="n">linewidth</span><span class="o">=</span><span class="mf">0.5</span><span class="p">,</span>
+    <span class="n">edgecolor</span><span class="o">=</span><span class="s1">&#39;black&#39;</span><span class="p">,</span>
+    <span class="n">legend</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
+    <span class="n">legend_kwds</span><span class="o">=</span><span class="p">{</span>
+        <span class="s1">&#39;label&#39;</span><span class="p">:</span> <span class="s2">&quot;Promedio de tasa de mortalidad (muertes por mil habitantes)&quot;</span><span class="p">,</span>
+        <span class="s1">&#39;orientation&#39;</span><span class="p">:</span> <span class="s2">&quot;vertical&quot;</span>
+    <span class="p">},</span>
+    <span class="n">ax</span><span class="o">=</span><span class="n">ax</span>
+<span class="p">)</span>
+
+<span class="k">for</span> <span class="n">idx</span><span class="p">,</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">gdf_regiones</span><span class="o">.</span><span class="n">iterrows</span><span class="p">():</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">annotate</span><span class="p">(</span>
+        <span class="n">text</span><span class="o">=</span><span class="n">row</span><span class="p">[</span><span class="s1">&#39;NombreRegion&#39;</span><span class="p">],</span>
+        <span class="n">xy</span><span class="o">=</span><span class="p">(</span><span class="n">row</span><span class="p">[</span><span class="s1">&#39;centroid&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">x</span><span class="p">,</span> <span class="n">row</span><span class="p">[</span><span class="s1">&#39;centroid&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">y</span><span class="p">),</span>
+        <span class="n">ha</span><span class="o">=</span><span class="s1">&#39;center&#39;</span><span class="p">,</span>
+        <span class="n">fontsize</span><span class="o">=</span><span class="mi">9</span><span class="p">,</span>
+        <span class="n">fontweight</span><span class="o">=</span><span class="s1">&#39;bold&#39;</span><span class="p">,</span>
+        <span class="n">color</span><span class="o">=</span><span class="s1">&#39;black&#39;</span><span class="p">,</span>
+        <span class="n">path_effects</span><span class="o">=</span><span class="p">[]</span>
+    <span class="p">)</span>
+
+<span class="n">ax</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span>
+    <span class="s1">&#39;Promedio de mortalidad por subregión en Antioquia&#39;</span><span class="p">,</span>
+    <span class="n">fontsize</span><span class="o">=</span><span class="mi">16</span><span class="p">,</span>
+    <span class="n">weight</span><span class="o">=</span><span class="s1">&#39;bold&#39;</span>
+<span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">axis</span><span class="p">(</span><span class="s1">&#39;off&#39;</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+</div>
+<p>El mapa coroplético presenta el <strong>promedio de la tasa de mortalidad (muertes por mil habitantes)</strong> calculado para cada subregión del departamento de Antioquia. La intensidad del color —de amarillo claro a rojo oscuro— indica el nivel del promedio de mortalidad: las tonalidades más oscuras corresponden a las subregiones con valores más altos.</p>
+<p>Se observa que las subregiones <strong>Suroeste</strong>, <strong>Magdalena Medio</strong> y <strong>Valle de Aburrá</strong> se destacan con las tonalidades más intensas, lo que evidencia que allí se concentra un <strong>mayor promedio de mortalidad</strong> en comparación con otras regiones.<br />
+Este comportamiento puede estar asociado a factores como <strong>mayor urbanización, densidad poblacional, envejecimiento de la población o diferencias en el acceso a los servicios de salud</strong>.</p>
+<p>En contraste, subregiones como <strong>Urabá</strong> y, en menor medida, <strong>Occidente</strong> y <strong>Oriente</strong> presentan colores más claros, reflejando un <strong>promedio de mortalidad más bajo</strong>.</p>
+</section>
+<section id="casos-de-defuncion-por-municipio">
+<h3>Casos de defunción por municipio<a class="headerlink" href="#casos-de-defuncion-por-municipio" title="Link to this heading">#</a></h3>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span><span class="mi">12</span><span class="p">))</span>
+<span class="n">df_merge</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span>
+    <span class="n">column</span><span class="o">=</span><span class="s1">&#39;NumeroCasos&#39;</span><span class="p">,</span>
+    <span class="n">cmap</span><span class="o">=</span><span class="s1">&#39;OrRd&#39;</span><span class="p">,</span>
+    <span class="n">legend</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
+    <span class="n">edgecolor</span><span class="o">=</span><span class="s1">&#39;black&#39;</span><span class="p">,</span>
+    <span class="n">linewidth</span><span class="o">=</span><span class="mf">0.3</span><span class="p">,</span>
+    <span class="n">legend_kwds</span><span class="o">=</span><span class="p">{</span><span class="s1">&#39;label&#39;</span><span class="p">:</span> <span class="s1">&#39;&#39;</span><span class="p">,</span> <span class="s1">&#39;orientation&#39;</span><span class="p">:</span> <span class="s1">&#39;vertical&#39;</span><span class="p">},</span>
+    <span class="n">ax</span><span class="o">=</span><span class="n">ax</span>
+<span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span><span class="s1">&#39;Número de casos de defunción por municipio&#39;</span><span class="p">,</span> <span class="n">fontsize</span><span class="o">=</span><span class="mi">16</span><span class="p">,</span> <span class="n">weight</span><span class="o">=</span><span class="s1">&#39;bold&#39;</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">axis</span><span class="p">(</span><span class="s1">&#39;off&#39;</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<img alt="_images/6cec6c7786c738f3999093707c5b81024b007cf583dc4c10e7c4a9caef536180.png" src="_images/6cec6c7786c738f3999093707c5b81024b007cf583dc4c10e7c4a9caef536180.png" />
+</div>
+</div>
+<p>El mapa coroplético representa el <strong>número total de defunciones registradas en cada municipio de Antioquia</strong> durante los años del 2005 hasta 2021. La intensidad del color varía desde tonos claros (menor número de casos) hasta rojos oscuros (mayor número de casos).</p>
+<p>Se observa que:</p>
+<ul class="simple">
+<li><p><strong>Medellín</strong> se destaca de forma muy marcada con el color más intenso, lo cual confirma su posición como el municipio con <strong>mayor cantidad absoluta de defunciones</strong> en todo el departamento.<br />
+Este resultado se asocia a su <strong>alta densidad poblacional y concentración urbana</strong>, factores que naturalmente elevan el número de muertes totales.</p></li>
+<li><p>La mayoría de los demás municipios presentan tonalidades claras, lo que refleja <strong>cantidades absolutas de defunciones considerablemente menores</strong> en comparación con Medellín.</p></li>
+</ul>
+<section id="municipios-con-mayor-numero-de-defunciones">
+<h4>Municipios con mayor numero de defunciones<a class="headerlink" href="#municipios-con-mayor-numero-de-defunciones" title="Link to this heading">#</a></h4>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">top10_casos</span> <span class="o">=</span> <span class="p">(</span>
+    <span class="n">df_merge</span>
+    <span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s1">&#39;NombreMunicipio&#39;</span><span class="p">,</span> <span class="n">as_index</span><span class="o">=</span><span class="kc">False</span><span class="p">)[</span><span class="s1">&#39;NumeroCasos&#39;</span><span class="p">]</span>
+    <span class="o">.</span><span class="n">sum</span><span class="p">()</span>
+    <span class="o">.</span><span class="n">sort_values</span><span class="p">(</span><span class="s1">&#39;NumeroCasos&#39;</span><span class="p">,</span> <span class="n">ascending</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+    <span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span>
+<span class="p">)</span>
+
+<span class="n">plt</span><span class="o">.</span><span class="n">figure</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span> <span class="mi">6</span><span class="p">))</span>
+<span class="n">sns</span><span class="o">.</span><span class="n">barplot</span><span class="p">(</span>
+    <span class="n">data</span><span class="o">=</span><span class="n">top10_casos</span><span class="p">,</span>
+    <span class="n">x</span><span class="o">=</span><span class="s1">&#39;NumeroCasos&#39;</span><span class="p">,</span>
+    <span class="n">y</span><span class="o">=</span><span class="s1">&#39;NombreMunicipio&#39;</span><span class="p">,</span>
+    <span class="n">palette</span><span class="o">=</span><span class="s1">&#39;Reds_r&#39;</span>
+<span class="p">)</span>
+
+<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s1">&#39;Número total de defunciones&#39;</span><span class="p">,</span> <span class="n">fontsize</span><span class="o">=</span><span class="mi">12</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s1">&#39;Municipio&#39;</span><span class="p">,</span> <span class="n">fontsize</span><span class="o">=</span><span class="mi">12</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s1">&#39;Top 10 municipios con mayor número de defunciones&#39;</span><span class="p">,</span> <span class="n">fontsize</span><span class="o">=</span><span class="mi">14</span><span class="p">,</span> <span class="n">weight</span><span class="o">=</span><span class="s1">&#39;bold&#39;</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">tight_layout</span><span class="p">()</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<img alt="_images/fc391b170750c810a424c2fddb18a254bb0e303512ff7b8987c2628e33c3db08.png" src="_images/fc391b170750c810a424c2fddb18a254bb0e303512ff7b8987c2628e33c3db08.png" />
+</div>
+</div>
+<p><strong>Interpretación</strong></p>
+<p>El gráfico de barras muestra los <strong>diez municipios de Antioquia con el mayor número absoluto de defunciones</strong> durante todos los años
+Se observa que <strong>Medellín</strong> encabeza el ranking de manera destacada, superando ampliamente a los demás municipios. Este comportamiento se relaciona con su <strong>alta concentración poblacional</strong>, ya que una mayor población implica un mayor número total de muertes, incluso cuando la tasa de mortalidad relativa (por cada mil habitantes) no sea la más alta.</p>
+<p>En un segundo nivel se encuentran municipios como <strong>Bello</strong>, <strong>Itagüí</strong> y <strong>Envigado</strong>, que junto con Medellín hacen parte del <strong>Área Metropolitana del Valle de Aburrá</strong>, región densamente poblada y con alta actividad económica.<br />
+Otros municipios que completan el top 10 son <strong>Rionegro</strong>, <strong>Turbo</strong>, <strong>Apartadó</strong>, <strong>Caucasia</strong>, <strong>Caldas</strong> y <strong>Copacabana</strong>, los cuales, pese a tener poblaciones más pequeñas, registran una cantidad absoluta de defunciones significativa por su rol como centros regionales.</p>
+</section>
+</section>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./."
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="intro.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Mortalidad en Antioquia – Análisis Georreferenciado</p>
+      </div>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+  <div class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav class="bd-toc-nav page-toc">
+    <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#objetivo-del-analisis-de-georreferenciacion">Objetivo del análisis de georreferenciación</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#librerias">Librerias</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#carga-de-los-datos">Carga de los datos</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#dataset-antioquia">Dataset Antioquia</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#estructura-general">Estructura general</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#dataset-filtrado">Dataset filtrado</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#naturaleza-de-las-variables">Naturaleza de las variables</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#porcentaje-de-nulos">Porcentaje de nulos</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#exploracion-de-categorias-de-la-variable-nombremunicipio">Exploración de categorías de la variable <em>NombreMunicipio</em></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#exploracion-de-categorias-de-la-variable-ano">Exploración de categorías de la variable <em>Año</em></a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#estadistica-descriptiva-de-numerocasos">Estadistica descriptiva de NumeroCasos</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#estadistica-descriptiva-de-tasaxmilhabitantes">Estadistica descriptiva de TasaXMilHabitantes</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#distribucion-de-tasaxmilhabitantes">Distribución de TasaXMilHabitantes</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#prueba-analitica-shapirowilk">Prueba analítica: Shapiro–Wilk</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#analisis-de-outliers">Analisis de Outliers</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#dataset-shapefile">Dataset Shapefile</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id1">Estructura general</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id2">Dataset filtrado</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#conversion-a-geodataframe">Conversión a GeoDataFrame</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#mapa-base-de-antioquia-municipios">Mapa base de Antioquia – Municipios</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#distribucion-espacial-de-la-tasa-de-mortalidad-en-antioquia">Distribución espacial de la tasa de mortalidad en Antioquia</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#interpretacion-del-mapa-de-mortalidad-en-antioquia">Interpretación del mapa de mortalidad en Antioquia</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#municipios-con-mayor-promedio-de-mortalidad">Municipios con mayor promedio de mortalidad</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#municipios-con-menor-promedio-de-mortalidad">Municipios con menor promedio de mortalidad</a></li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#promedio-de-mortalidad-por-subregion-en-antioquia">Promedio de mortalidad por subregión en Antioquia</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#casos-de-defuncion-por-municipio">Casos de defunción por municipio</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#municipios-con-mayor-numero-de-defunciones">Municipios con mayor numero de defunciones</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By The Jupyter Book Community
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2023.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script src="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
+<script src="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>
